@@ -1,0 +1,13 @@
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# 项目特定
+models/          # 训练好的模型（通常较大，可不上传）
+logs/            # 日志文件
+*.log
+.DS_Store        #  macOS 系统文件
+*.jsonl          # 可能的大文件
